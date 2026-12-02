@@ -1,20 +1,20 @@
 {
-    "versionCode":  20261111,
-    "versionName":  "1.1.2",
-    "tag":  "v1.1.2",
-    "url":  "https://github.com/hsdjigheui/kiri-release/releases/download/v1.1.2/app-release.apk",
-    "mirrors":  [
-                    "https://ghfast.top/https://github.com/hsdjigheui/kiri-release/releases/download/v1.1.2/app-release.apk",
-                    "https://gh-proxy.com/https://github.com/hsdjigheui/kiri-release/releases/download/v1.1.2/app-release.apk",
-                    "https://ghproxy.net/https://github.com/hsdjigheui/kiri-release/releases/download/v1.1.2/app-release.apk"
-                ],
-    "sha256":  "6c6422ed41723770fe9f72e09b5fbde888b56ca5b68c3ee6aa7398f4f35380b3",
-    "size":  2919127,
-    "notes":  [
-                  "新增抖音板块：界面显示、视频与下载、评论与消息分组，独立配置互不影响",
-                  "新增评论屏蔽词：按关键词过滤评论区内容，支持多词与一键清空",
-                  "新增面板调节：可自定义浮层面板的高度、宽度与透明度",
-                  "新增底栏沉浸：视频画面延伸至屏幕底部，底栏背景透明，切换页面不再闪烁",
-                  "支持快手、小红书、红果、抖音四端适配"
-              ]
+  "versionCode": 20263330,
+  "versionName": "3.3.3",
+  "tag": "v3.3.3",
+  "url": "https://github.com/hsdjigheui/kiri-release/releases/download/v3.3.3/app-release.apk",
+  "mirrors": [
+    "https://ghfast.top/https://github.com/hsdjigheui/kiri-release/releases/download/v3.3.3/app-release.apk",
+    "https://gh-proxy.com/https://github.com/hsdjigheui/kiri-release/releases/download/v3.3.3/app-release.apk",
+    "https://ghproxy.net/https://github.com/hsdjigheui/kiri-release/releases/download/v3.3.3/app-release.apk"
+  ],
+  "sha256": "CBC5DB983773075757DC6DC16B964B724997C69F143FDBFF00D019B9306955C1",
+  "size": 2184339,
+  "notes": [
+    "还原旧版更新弹窗：检测更新、GitHub 地址两行入口，检测结果就地显示",
+    "修复 16 KB 页对齐，Android 15 不再弹应用兼容性警告",
+    "主页宿主卡适配版本号完整显示，四个宿主头像与红果入口图标还原旧版",
+    "模块设置切到后台后仍保留在最近任务，可随时切回",
+    "移除模拟更新与更新源入口，更新日志精简"
+  ]
 }
