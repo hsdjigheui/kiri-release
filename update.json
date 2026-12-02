@@ -8,13 +8,7 @@
     "https://gh-proxy.com/https://github.com/hsdjigheui/kiri-release/releases/download/v3.3.3/app-release.apk",
     "https://ghproxy.net/https://github.com/hsdjigheui/kiri-release/releases/download/v3.3.3/app-release.apk"
   ],
-  "sha256": "CBC5DB983773075757DC6DC16B964B724997C69F143FDBFF00D019B9306955C1",
+  "sha256": "630E6E36ACFB34F227A472AD6301859773D09F9D9A9674221CED95027504CA35",
   "size": 2184339,
-  "notes": [
-    "还原旧版更新弹窗：检测更新、GitHub 地址两行入口，检测结果就地显示",
-    "修复 16 KB 页对齐，Android 15 不再弹应用兼容性警告",
-    "主页宿主卡适配版本号完整显示，四个宿主头像与红果入口图标还原旧版",
-    "模块设置切到后台后仍保留在最近任务，可随时切回",
-    "移除模拟更新与更新源入口，更新日志精简"
-  ]
+  "notes": []
 }
